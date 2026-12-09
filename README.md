@@ -1,0 +1,83 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/wordmark-dark.svg">
+    <img src="images/wordmark.svg" alt="Tomato Injector" width="300">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dudul19/tomato-injector/releases/latest"><img src="https://img.shields.io/github/v/release/dudul19/tomato-injector?color=ec185d" alt="release"></a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-555" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/arch-arm64%20%2F%20armv7-555" alt="arm64 / armv7">
+  <a href="https://tomatosc.my.id"><img src="https://img.shields.io/badge/website-tomatosc.my.id-695aa6" alt="website"></a>
+</p>
+
+# Tomato Injector
+
+A small VPN client for Android with SSH, Xray (VLESS, VMess, Trojan) and SlowDNS.
+It runs the whole device through the tunnel, needs no root and the APK is about
+500 KB.
+
+This repository is a showcase. It has the documentation, screenshots and release
+APKs, but not the source code.
+
+## Download
+
+Get the APK from [Releases](https://github.com/dudul19/tomato-injector/releases/latest):
+
+- `arm64-v8a` for most phones from the last few years
+- `armeabi-v7a` for older 32-bit phones
+
+Google Play Protect may warn because the app is not from the Play Store. Tap
+**More details** › **Install anyway**.
+
+## Protocols
+
+| | |
+|---|---|
+| SSH | Direct, HTTP payload, SSL / SNI, payload + SSL, remote proxy |
+| Xray | VLESS, VMess, Trojan |
+| Xray transport | WebSocket, HTTPUpgrade, gRPC, XHTTP, TCP, with or without TLS |
+| SlowDNS | For SSH and Xray, with a choice of DNS record type and resolver |
+
+SSH works with old and new servers: modern key exchange and ciphers first, older
+ones as a fallback. UDP goes through UDPGW.
+
+## Features
+
+- Payload editor with the usual tokens (`[host]`, `[crlf]`, `[bug]` and more).
+- Import from a VLESS / VMess / Trojan link or a `.tmt` config file, and share
+  configs as `.tmt`.
+- Several saved configs, switched from the top bar.
+- Reconnects by itself when the connection or the network drops.
+- Tethering: share the VPN with a hotspot through a built-in proxy (no root) or
+  route the whole hotspot through the tunnel (root).
+- Shows the phone's local IP and operator in the log when the app opens.
+- Dark and light theme.
+
+## Preview
+
+<p align="center">
+  <img src="images/connected.png" width="240" alt="Connected">
+  <img src="images/log.png" width="240" alt="Log">
+</p>
+
+## Support
+
+If the app helps you, you can support the work on
+[Saweria](https://saweria.co/dudulrealnofek).
+
+## Credits
+
+Made by [@dudulrealnofek](https://t.me/dudulrealnofek). Group: [@tfnuklir](https://t.me/tfnuklir).
+
+Thanks to:
+
+- [JSch](https://github.com/mwiede/jsch) (mwiede) for SSH
+- [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) (heiher) for the TUN layer
+- [David Fifield](https://www.bamsoftware.com/software/dnstt/) for dnstt (SlowDNS)
+- [Xray-core](https://github.com/XTLS/Xray-core) (XTLS) for the VLESS, VMess and Trojan protocols
+
+## License
+
+The app is free to use. The source code is not published. All rights reserved.
