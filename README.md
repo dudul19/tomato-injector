@@ -78,6 +78,14 @@ Thanks to:
 - [David Fifield](https://www.bamsoftware.com/software/dnstt/) for dnstt (SlowDNS)
 - [Xray-core](https://github.com/XTLS/Xray-core) (XTLS) for the VLESS, VMess and Trojan protocols
 
+## Guide and policies
+
+- [Guide](docs/GUIDE.md) · [Panduan (Bahasa Indonesia)](docs/GUIDE.id.md)
+- [Privacy policy](PRIVACY.md)
+- [Terms of use](TERMS.md)
+- [Open-source licenses](LICENSES.md)
+
 ## License
 
 The app is free to use. The source code is not published. All rights reserved.
+Open-source parts keep their own licenses, listed in [LICENSES.md](LICENSES.md).
