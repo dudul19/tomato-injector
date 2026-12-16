@@ -46,12 +46,16 @@ ones as a fallback. UDP goes through UDPGW.
 ## Features
 
 - Payload editor with the usual tokens (`[host]`, `[crlf]`, `[bug]` and more).
-- Import from a VLESS / VMess / Trojan link or a `.tmt` config file, and share
-  configs as `.tmt`.
+- Import from an `ssh://`, `vless://`, `vmess://` or `trojan://` link, a QR code
+  or a `.tmt` config file; share configs as `.tmt` or as a link.
+- Edits save to the loaded config by themselves.
 - Several saved configs, switched from the top bar.
 - Reconnects by itself when the connection or the network drops.
 - Tethering: share the VPN with a hotspot through a built-in proxy (no root) or
   route the whole hotspot through the tunnel (root).
+- Split tunnel: pick apps that skip the VPN, or the only apps that use it.
+- Side menu for configs, tethering, split tunnel, log and settings.
+- Checks GitHub once a day and shows when a new version is out.
 - Shows the phone's local IP and operator in the log when the app opens.
 - Dark and light theme.
 
