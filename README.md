@@ -58,7 +58,7 @@ ones as a fallback. UDP goes through UDPGW.
   VPN runs.
 - Account info from Tomato servers: usage, IP limit and days left.
 - Backup and restore of all configs and settings.
-- Edits save to the loaded config by themselves.
+- Save edits to the loaded config with Save; duplicate a config from its menu.
 - Several saved configs, switched from the top bar.
 - Reconnects by itself when the connection or the network drops.
 - Tethering: share the VPN with a hotspot through a built-in proxy (no root) or

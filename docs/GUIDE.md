@@ -58,7 +58,7 @@ An Android VPN client. Every app on the phone goes through the tunnel; no root n
 
 While connected the list is locked. Stop the VPN to change it.
 
-Edits save to the loaded config by themselves; a short message shows **Saved to …**.
+Edits are not saved by themselves: tap **Save** in the side menu to keep them in the loaded config (it shows **Not saved** while there are changes).
 
 ## 5. SSH
 
@@ -144,8 +144,9 @@ SSL/SNI and payload are off while SlowDNS is on.
 
 A config is everything on Home: account, payload, SNI, SlowDNS and the rest. Configs are `.tmt` files and are not locked.
 
-- **Configs** (side menu or the config name on top): tap one to load it. **⋮** on a config: **Rename**, **Delete**. The share icon shares it.
-- **Save as new config** (side menu): a copy under a new name. If the name exists, the button turns into **Replace**. **Save SSH password** off leaves the password out.
+- **Configs** (side menu or the config name on top): tap one to load it. **⋮** on a config: **Rename**, **Duplicate**, **Delete**. The share icon shares it.
+- **Save** (side menu): keeps your changes in the loaded config.
+- **Save as new config** (side menu): a copy under a new name; the loaded config stays as it was. If the name exists, the button turns into **Replace**. **Save SSH password** off leaves the password out.
 - **Import** (side menu), three ways:
   - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://` or `.tmt` text.
   - **Scan a QR code** with the camera.
@@ -163,7 +164,7 @@ A config is everything on Home: account, payload, SNI, SlowDNS and the rest. Con
 | Group | Items |
 |---|---|
 | Top | App version, loaded config, and status while connected. |
-| **Config** | Configs, Save as new config, Import, Share config. |
+| **Config** | Configs, Save, Save as new config, Import, Share config. |
 | **Network** | Tethering (shows Off, Proxy or Root), Split tunnel (shows Off or the number of apps). |
 | **App** | Log, Settings, About. |
 

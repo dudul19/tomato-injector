@@ -58,7 +58,7 @@ Aplikasi VPN untuk Android. Semua aplikasi di HP lewat tunnel, tanpa root.
 
 Saat tersambung, daftar dikunci. Stop VPN dulu untuk mengubahnya.
 
-Perubahan otomatis tersimpan ke config yang sedang dipakai, ditandai pesan singkat **Saved to …**.
+Perubahan tidak tersimpan otomatis: tekan **Save** di menu samping untuk menyimpannya ke config yang sedang dipakai (tertulis **Not saved** selama ada perubahan).
 
 ## 5. SSH
 
@@ -144,8 +144,9 @@ SSL/SNI dan payload mati selama SlowDNS aktif.
 
 Config berisi semua yang ada di Home: akun, payload, SNI, SlowDNS, dan lainnya. Config berupa file `.tmt` dan tidak dikunci.
 
-- **Configs** (menu samping atau nama config di atas): tap salah satu untuk memakainya. **⋮** di config: **Rename**, **Delete**. Ikon share untuk membagikannya.
-- **Save as new config** (menu samping): salinan dengan nama baru. Kalau nama sudah ada, tombolnya berubah jadi **Replace**. **Save SSH password** dimatikan berarti password tidak ikut disimpan.
+- **Configs** (menu samping atau nama config di atas): tap salah satu untuk memakainya. **⋮** di config: **Rename**, **Duplicate**, **Delete**. Ikon share untuk membagikannya.
+- **Save** (menu samping): menyimpan perubahan ke config yang sedang dipakai.
+- **Save as new config** (menu samping): salinan dengan nama baru; config yang sedang dipakai tetap seperti semula. Kalau nama sudah ada, tombolnya berubah jadi **Replace**. **Save SSH password** dimatikan berarti password tidak ikut disimpan.
 - **Import** (menu samping), tiga cara:
   - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://`, atau teks `.tmt`.
   - **Scan a QR code** dengan kamera.
@@ -163,7 +164,7 @@ Config berisi semua yang ada di Home: akun, payload, SNI, SlowDNS, dan lainnya. 
 | Grup | Isi |
 |---|---|
 | Atas | Versi aplikasi, config yang dipakai, dan status saat tersambung. |
-| **Config** | Configs, Save as new config, Import, Share config. |
+| **Config** | Configs, Save, Save as new config, Import, Share config. |
 | **Network** | Tethering (menampilkan Off, Proxy, atau Root), Split tunnel (menampilkan Off atau jumlah aplikasi). |
 | **App** | Log, Settings, About. |
 
