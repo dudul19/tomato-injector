@@ -53,8 +53,9 @@ ones as a fallback. UDP goes through UDPGW.
   as a link.
 - Change IP: airplane mode on and off with root, Shizuku, the assistant role or by
   hand, on a schedule or after failed connects, until the IP is in your ranges.
-- Ads block: DNS lists (StevenBlack, AdAway, Peter Lowe), updated every 3 days,
-  with allowed sites.
+- Ads block: DNS lists (StevenBlack, AdAway, Peter Lowe, OISD big, Tomato extra),
+  updated every 3 days, with allowed sites. Lists stay in memory only while the
+  VPN runs.
 - Account info from Tomato servers: usage, IP limit and days left.
 - Backup and restore of all configs and settings.
 - Edits save to the loaded config by themselves.

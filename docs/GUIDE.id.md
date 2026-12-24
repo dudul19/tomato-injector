@@ -197,7 +197,7 @@ Memilih aplikasi yang tidak lewat VPN.
 |---|---|
 | **Ping check** | Tiap 10, 30, atau 60 detik, atau mati. Dua ping gagal berturut-turut memicu reconnect. |
 | **Ping target** | Alamat HTTP untuk ping. Default `cp.cloudflare.com/generate_204`. |
-| **DNS for apps** | DNS untuk aplikasi, dikirim lewat tunnel. 1.1.1.1, 8.8.8.8, atau isi sendiri. |
+| **DNS for apps** | DNS untuk aplikasi. **Automatic** langsung bertanya ke DNS SIM atau Wi-Fi (di luar tunnel), cadangannya 1.1.1.1. 1.1.1.1 (default), 8.8.8.8, atau isi sendiri dikirim lewat tunnel. |
 | **UDPGW** | Khusus SSH. Port UDPGW server, default `7300`. 0 mematikan UDP. |
 | **MTU** | 1500, 4000, atau 8500 (default). |
 | **Theme** | Dark atau Light. |
@@ -224,7 +224,7 @@ Buka dengan tombol log atau geser ke kiri. Isinya setiap langkah: proses connect
 | Masalah | Yang dicek |
 |---|---|
 | Tertahan di **Connecting…** | Buka log. Cek host, port, dan password. Kalau pakai payload, coba template atau bug host lain. |
-| Tersambung tapi tidak ada internet | Apakah ping target bisa dijangkau? Coba **DNS for apps** lain. Untuk SSH, cek port UDPGW ke pemilik server. |
+| Tersambung tapi tidak ada internet | Apakah ping target bisa dijangkau? Coba **DNS for apps** lain, misalnya **Automatic**. Untuk SSH, cek port UDPGW ke pemilik server. |
 | SlowDNS lambat atau macet | Coba **Record type** atau **DNS resolver** lain, turunkan **EDNS0 size**, coba **UDP sockets** 2 atau 4. |
 | Xray tidak ada balasan | Transport, path, dan Host header harus sama dengan server. Kalau pakai bug host, biarkan **Allow insecure** On. |
 | Aplikasi bank tidak mau terbuka | Masukkan ke [Split tunnel](#12-split-tunnel). |

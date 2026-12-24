@@ -197,7 +197,7 @@ Choose apps that do not go through the VPN.
 |---|---|
 | **Ping check** | Every 10, 30 or 60 s, or off. Two failed pings in a row start a reconnect. |
 | **Ping target** | HTTP address for the ping. Default `cp.cloudflare.com/generate_204`. |
-| **DNS for apps** | DNS used by apps, sent through the tunnel. 1.1.1.1, 8.8.8.8 or your own. |
+| **DNS for apps** | DNS used by apps. **Automatic** asks the DNS of your SIM or Wi-Fi directly (outside the tunnel) and falls back to 1.1.1.1. 1.1.1.1 (default), 8.8.8.8 or your own go through the tunnel. |
 | **UDPGW** | SSH only. Server UDPGW port, default `7300`. 0 turns UDP off. |
 | **MTU** | 1500, 4000 or 8500 (default). |
 | **Theme** | Dark or Light. |
@@ -224,7 +224,7 @@ Open it with the log button or a swipe to the left. It shows every step: connect
 | Problem | What to check |
 |---|---|
 | Stuck on **Connecting…** | Open the log. Check host, port and password. With payload, try another template or bug host. |
-| Connects, but no internet | Ping target reachable? Try another **DNS for apps**. For SSH, check the UDPGW port with your server. |
+| Connects, but no internet | Ping target reachable? Try another **DNS for apps**, for example **Automatic**. For SSH, check the UDPGW port with your server. |
 | SlowDNS slow or stuck | Try another **Record type** or **DNS resolver**, lower **EDNS0 size**, try 2 or 4 **UDP sockets**. |
 | Xray: no reply | Transport, path and Host header must match the server. With a bug host keep **Allow insecure** on. |
 | Banking app refuses to open | Add it to [Split tunnel](#12-split-tunnel). |
