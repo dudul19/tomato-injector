@@ -14,9 +14,9 @@
 
 # Tomato Injector
 
-A small VPN client for Android with SSH, Xray (VLESS, VMess, Trojan) and SlowDNS.
-It runs the whole device through the tunnel, needs no root and the APK is about
-500 KB.
+A small VPN client for Android with SSH, Xray (VLESS, VMess, Trojan), OpenVPN,
+ZiVPN and SlowDNS. It runs the whole device through the tunnel, needs no root and
+the APK is about 4 MB.
 
 This repository is a showcase. It has the documentation, screenshots and release
 APKs, but not the source code.
@@ -38,6 +38,8 @@ Google Play Protect may warn because the app is not from the Play Store. Tap
 | SSH | Direct, HTTP payload, SSL / SNI, payload + SSL, remote proxy |
 | Xray | VLESS, VMess, Trojan |
 | Xray transport | WebSocket, HTTPUpgrade, gRPC, XHTTP, TCP, with or without TLS |
+| OpenVPN | TCP, UDP, SSL / SNI, WebSocket, WebSocket + TLS, with payload and remote proxy |
+| ZiVPN | UDP (Hysteria2), server, port and password |
 | SlowDNS | For SSH and Xray, with a choice of DNS record type and resolver |
 
 SSH works with old and new servers: modern key exchange and ciphers first, older
@@ -46,8 +48,15 @@ ones as a fallback. UDP goes through UDPGW.
 ## Features
 
 - Payload editor with the usual tokens (`[host]`, `[crlf]`, `[bug]` and more).
-- Import from an `ssh://`, `vless://`, `vmess://` or `trojan://` link, a QR code
-  or a `.tmt` config file; share configs as `.tmt` or as a link.
+- Import from an `ssh://`, `vless://`, `vmess://`, `trojan://` or `zivpn://` link,
+  a QR code, a `.tmt` config file or an `.ovpn` file; share configs as `.tmt` or
+  as a link.
+- Change IP: airplane mode on and off with root, Shizuku, the assistant role or by
+  hand, on a schedule or after failed connects, until the IP is in your ranges.
+- Ads block: DNS lists (StevenBlack, AdAway, Peter Lowe), updated every 3 days,
+  with allowed sites.
+- Account info from Tomato servers: usage, IP limit and days left.
+- Backup and restore of all configs and settings.
 - Edits save to the loaded config by themselves.
 - Several saved configs, switched from the top bar.
 - Reconnects by itself when the connection or the network drops.
@@ -81,6 +90,9 @@ Thanks to:
 - [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel) (heiher) for the TUN layer
 - [David Fifield](https://www.bamsoftware.com/software/dnstt/) for dnstt (SlowDNS)
 - [Xray-core](https://github.com/XTLS/Xray-core) (XTLS) for the VLESS, VMess and Trojan protocols
+- [Hysteria](https://github.com/apernet/hysteria) (apernet) for ZiVPN
+- [OpenVPN](https://openvpn.net) for the OpenVPN protocol
+- [Shizuku](https://github.com/RikkaApps/Shizuku) (RikkaApps) for Change IP without root
 
 ## Guide and policies
 
