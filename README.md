@@ -49,8 +49,8 @@ ones as a fallback. UDP goes through UDPGW.
 
 - Payload editor with the usual tokens (`[host]`, `[crlf]`, `[bug]` and more).
 - Import from an `ssh://`, `vless://`, `vmess://`, `trojan://` or `zivpn://` link,
-  a QR code, a `.tmt` config file or an `.ovpn` file; share configs as `.tmt` or
-  as a link.
+  a QR code or an `.ovpn` file; share an account as a link. Backup & restore moves
+  all configs to another phone.
 - Change IP: airplane mode on and off with root, Shizuku, the assistant role or by
   hand, on a schedule or after failed connects, until the IP is in your ranges.
 - Ads block: DNS lists (StevenBlack, AdAway, Peter Lowe, OISD big, Tomato extra),

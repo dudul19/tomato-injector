@@ -142,21 +142,21 @@ SSL/SNI and payload are off while SlowDNS is on.
 
 ## 9. Configs
 
-A config is everything on Home: account, payload, SNI, SlowDNS and the rest. Configs are `.tmt` files and are not locked.
+A config is everything on Home: account, payload, SNI, SlowDNS and the rest.
 
 - **Configs** (side menu or the config name on top): tap one to load it. **⋮** on a config: **Rename**, **Duplicate**, **Delete**. The share icon shares it.
 - **Save** (side menu): keeps your changes in the loaded config.
 - **Save as new config** (side menu): a copy under a new name; the loaded config stays as it was. If the name exists, the button turns into **Replace**. **Save SSH password** off leaves the password out.
 - **Import** (side menu), three ways:
-  - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://` or `.tmt` text.
+  - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://` or `zivpn://`.
   - **Scan a QR code** with the camera.
-  - **Open a .tmt file** from Files or Download.
-- Opening a link or a `.tmt` file from another app (Telegram, browser) imports it too. Every import becomes a new config.
+  - **Open a file**: an `.ovpn` file or a backup from Files or Download.
+- Opening an `ssh://`, `vless://`, `vmess://` or `trojan://` link from another app (Telegram, browser) imports it too. Every import becomes a new config.
 - **Share config** (side menu):
-  - **File .tmt**: the whole config.
-  - **Copy link**: account only, as `ssh://`, `vless://`, `vmess://` or `trojan://`. SSH links over SlowDNS can't be made (no server host).
+  - **Copy link**: account only, as `ssh://`, `vless://`, `vmess://`, `trojan://` or `zivpn://`. OpenVPN, and SSH over SlowDNS without a server host, have no link.
+  - To move whole configs, use **Backup & restore**.
   - **Include password** (SSH): off makes others type their own.
-- A `.tmt` from a newer app version shows **Can't open this config** with **Get update**.
+- A link that needs a newer app version shows **Can't open this config** with **Get update**.
 - Configs can't be loaded, imported or saved as new while connected.
 
 ## 10. Side menu

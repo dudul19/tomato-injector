@@ -142,21 +142,21 @@ SSL/SNI dan payload mati selama SlowDNS aktif.
 
 ## 9. Config
 
-Config berisi semua yang ada di Home: akun, payload, SNI, SlowDNS, dan lainnya. Config berupa file `.tmt` dan tidak dikunci.
+Config berisi semua yang ada di Home: akun, payload, SNI, SlowDNS, dan lainnya.
 
 - **Configs** (menu samping atau nama config di atas): tap salah satu untuk memakainya. **⋮** di config: **Rename**, **Duplicate**, **Delete**. Ikon share untuk membagikannya.
 - **Save** (menu samping): menyimpan perubahan ke config yang sedang dipakai.
 - **Save as new config** (menu samping): salinan dengan nama baru; config yang sedang dipakai tetap seperti semula. Kalau nama sudah ada, tombolnya berubah jadi **Replace**. **Save SSH password** dimatikan berarti password tidak ikut disimpan.
 - **Import** (menu samping), tiga cara:
-  - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://`, atau teks `.tmt`.
+  - **Paste a link or config**: `ssh://`, `vless://`, `vmess://`, `trojan://`, atau `zivpn://`.
   - **Scan a QR code** dengan kamera.
-  - **Open a .tmt file** dari Files atau Download.
-- Membuka link atau file `.tmt` dari aplikasi lain (Telegram, browser) juga langsung meng-import. Setiap import menjadi config baru.
+  - **Open a file**: file `.ovpn` atau backup dari Files atau Download.
+- Membuka link `ssh://`, `vless://`, `vmess://`, atau `trojan://` dari aplikasi lain (Telegram, browser) juga langsung meng-import. Setiap import menjadi config baru.
 - **Share config** (menu samping):
-  - **File .tmt**: seluruh config.
-  - **Copy link**: akun saja, berupa `ssh://`, `vless://`, `vmess://`, atau `trojan://`. Link SSH lewat SlowDNS tidak bisa dibuat (tidak ada host server).
+  - **Copy link**: akun saja, berupa `ssh://`, `vless://`, `vmess://`, `trojan://`, atau `zivpn://`. OpenVPN dan SSH lewat SlowDNS tanpa host server tidak punya link.
+  - Untuk memindahkan seluruh config, pakai **Backup & restore**.
   - **Include password** (SSH): dimatikan berarti orang lain harus mengisi password sendiri.
-- File `.tmt` dari versi aplikasi yang lebih baru menampilkan **Can't open this config** dengan tombol **Get update**.
+- Link yang butuh versi aplikasi lebih baru menampilkan **Can't open this config** dengan tombol **Get update**.
 - Selama tersambung, config tidak bisa diganti, di-import, atau disimpan sebagai config baru.
 
 ## 10. Menu samping
